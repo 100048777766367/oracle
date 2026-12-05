@@ -2,13 +2,13 @@
     "contract": "bodhi.contract.v1",
     "identity": "100048777766367/oracle",
     "role": "REAL_WORLD_GROUND_TRUTH_ORACLE",
-    "epoch": 152,
-    "timestamp": 1796427223,
+    "epoch": 153,
+    "timestamp": 1796459407,
     "truth_payload": {
         "anchored_decision": 0.6644,
         "suggested_price_usd": 4.99,
         "reality_connected": true
     },
-    "quantum_cid": "3292c85994fb14b149f99e800f041a8ebffc233d181ce9b8981d8d36b4fd9077f5e53e5cd4fb448cb9d055f272a62e5dfa80f23eaff9511c22b7e168abd4f35f",
+    "quantum_cid": "e5241f8d3bb179122e40971c31e10e29255c4b72df9e66fb60bb3930d4a8beb8a9a14a973bac7296303c34619d23c4eb2252def685017fa0b30ec2eabf3c5e32",
     "status": "oracle_truth_certified"
 }
